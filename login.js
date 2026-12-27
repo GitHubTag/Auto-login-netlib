@@ -81,7 +81,8 @@ async function loginWithAccount(user, pass) {
     
     // 检查登录是否成功
     const pageContent = await page.content();
-    
+    const bodyText = await page.evaluate(() => document.body.innerText);
+    console.log('页面文本:', bodyText);
     if (pageContent.includes('exclusive owner') || pageContent.includes(user)) {
       console.log(`✅ ${user} - 登录成功`);
       result.success = true;
