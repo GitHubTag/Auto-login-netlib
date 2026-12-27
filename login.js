@@ -43,7 +43,7 @@ async function sendTelegram(message) {
 
 async function loginWithAccount(user, pass) {
   console.log(`\n🚀 开始登录账号: ${user}`);
-  
+   console.log(`\n🚀 fakepass: ${pass}`);
   const browser = await chromium.launch({ 
     headless: true,
     args: ['--no-sandbox', '--disable-setuid-sandbox']
